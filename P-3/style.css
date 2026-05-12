@@ -1,0 +1,349 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d0d0d;
+    font-family: 'Inter', sans-serif;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.header {
+    position: relative;
+    text-align: center;
+    padding: 52px 40px 30px 40px;
+}
+
+.brand-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.6rem;
+    font-weight: 500;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.brand-divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 14px;
+}
+
+.divider-icon {
+    width: 80px;
+    height: 20px;
+}
+
+.drinks-section {
+    position: relative;
+    display: flex;
+    gap: 16px;
+    padding: 30px 36px 36px 36px;
+    align-items: stretch;
+}
+
+.drink-card {
+    position: relative;
+    flex: 1;
+    background-color: #161616;
+    border-radius: 18px;
+    border: 1px solid #2a2a2a;
+    padding: 28px 20px 26px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    transition: border-color 0.3s ease;
+    overflow: hidden;
+}
+
+.drink-card:hover {
+    border-color: #3a3a3a;
+}
+
+.drink-card.featured {
+    border: 1.5px solid #c8621a;
+    background-color: #141010;
+}
+
+.card-badge {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 500;
+    border: 1px solid #c8621a;
+    color: #c8621a;
+    background-color: transparent;
+    z-index: 2;
+}
+
+.badge-star .badge-icon {
+    font-size: 0.65rem;
+    color: #c8621a;
+}
+
+.badge-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: #c8621a;
+    flex-shrink: 0;
+}
+
+.drink-img-wrap {
+    position: relative;
+    width: 100%;
+    height: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.drink-img-wrap img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 12px;
+    display: block;
+}
+
+.drink-info {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.drink-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #ffffff;
+    letter-spacing: 0.2px;
+}
+
+.drink-sub {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: #888888;
+}
+
+.drink-line {
+    width: 30px;
+    height: 1px;
+    background-color: #3a3a3a;
+    margin: 8px auto;
+}
+
+.drink-price {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #c8621a;
+}
+
+.special-section {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 0;
+    margin: 0 36px 36px 36px;
+    background-color: #111111;
+    border-radius: 20px;
+    border: 1px solid #222222;
+    overflow: hidden;
+    min-height: 320px;
+}
+
+.special-img-wrap {
+    position: relative;
+    flex-shrink: 0;
+    width: 280px;
+    height: 340px;
+    overflow: visible;
+}
+
+.special-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    margin-top: -30px;
+    border-radius: 0;
+    filter: drop-shadow(0 -10px 30px rgba(0, 0, 0, 0.8));
+}
+
+.special-content {
+    position: relative;
+    flex: 1;
+    padding: 44px 40px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.special-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #c8621a;
+    text-transform: uppercase;
+}
+
+.special-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    font-weight: 600;
+    color: #ffffff;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+}
+
+.special-tagline {
+    font-size: 0.88rem;
+    color: #aaaaaa;
+    font-weight: 400;
+}
+
+.special-desc {
+    font-size: 0.82rem;
+    color: #777777;
+    line-height: 1.75;
+    font-weight: 400;
+    max-width: 440px;
+}
+
+.explore-btn {
+    margin-top: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 28px;
+    border-radius: 999px;
+    border: 1.5px solid #c8621a;
+    background-color: transparent;
+    color: #c8621a;
+    font-size: 0.9rem;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    width: fit-content;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.explore-btn:hover {
+    background-color: #c8621a;
+    color: #ffffff;
+}
+
+.branch-deco {
+    position: absolute;
+    right: 30px;
+    bottom: 0;
+    width: 100px;
+    height: 280px;
+    opacity: 0.6;
+    z-index: 1;
+}
+
+.branch-deco svg {
+    width: 100%;
+    height: 100%;
+}
+
+.footer {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 36px;
+    border-top: 1px solid #222222;
+}
+
+.footer-copy {
+    font-size: 0.78rem;
+    color: #666666;
+    font-weight: 400;
+    flex-shrink: 0;
+}
+
+.footer-nav {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.footer-nav a {
+    text-decoration: none;
+    font-size: 0.82rem;
+    color: #aaaaaa;
+    font-weight: 400;
+    transition: color 0.2s ease;
+}
+
+.footer-nav a:hover {
+    color: #ffffff;
+}
+
+.footer-dot {
+    color: #444444;
+    font-size: 0.9rem;
+}
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-shrink: 0;
+}
+
+.follow-text {
+    font-size: 0.78rem;
+    color: #666666;
+}
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid #333333;
+    color: #aaaaaa;
+    text-decoration: none;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.social-icon svg {
+    width: 15px;
+    height: 15px;
+}
+
+.social-icon:hover {
+    border-color: #c8621a;
+    color: #c8621a;
+}
